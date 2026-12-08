@@ -1,0 +1,16 @@
+sample,exclude_460,comparison,rule,types,included_cells,cell_coverage,included_library,library_coverage
+GSM8595805,False,D28_vs_Sham,fixed_all8,B_plasma|CM|DC|Fibroblast|ILC2|MAIT|Macrophage_monocyte,19873,0.552857063373,2957294,0.642291412329
+GSM9460461,False,D28_vs_Sham,fixed_all8,B_plasma|CM|DC|Fibroblast|ILC2|MAIT|Macrophage_monocyte,17458,0.448757165257,7109785,0.640307504595
+GSM9460463,False,D28_vs_Sham,fixed_all8,B_plasma|CM|DC|Fibroblast|ILC2|MAIT|Macrophage_monocyte,30483,0.49616680502,11895044,0.705007138356
+GSM8595803,False,D28_vs_Sham,fixed_all8,B_plasma|CM|DC|Fibroblast|ILC2|MAIT|Macrophage_monocyte,10193,0.718272144317,1017603,0.780432043329
+GSM9460459,False,D28_vs_Sham,fixed_all8,B_plasma|CM|DC|Fibroblast|ILC2|MAIT|Macrophage_monocyte,22641,0.55555282917,7835324,0.715860660081
+GSM8595805,False,D28_vs_Sham,dynamic_contrast,B_plasma|CM|DC|EC|Fibroblast|ILC2|MAIT|Macrophage_monocyte|Mast_cells|NM|Neutrophil|Pericyte|SMC|Schwann_quiescent|T_NK|vEpicardial_derived,35480,0.98703610972,4588792,0.996634658091
+GSM9460461,False,D28_vs_Sham,dynamic_contrast,B_plasma|CM|DC|EC|Fibroblast|ILC2|MAIT|Macrophage_monocyte|Mast_cells|NM|Neutrophil|Pericyte|SMC|Schwann_quiescent|T_NK|vEpicardial_derived,27406,0.704470092281,11089866,0.998753749199
+GSM9460463,False,D28_vs_Sham,dynamic_contrast,B_plasma|CM|DC|EC|Fibroblast|ILC2|MAIT|Macrophage_monocyte|Mast_cells|NM|Neutrophil|Pericyte|SMC|Schwann_quiescent|T_NK|vEpicardial_derived,46784,0.761495515732,16820679,0.996944506216
+GSM8595803,False,D28_vs_Sham,dynamic_contrast,B_plasma|CM|DC|EC|Fibroblast|ILC2|MAIT|Macrophage_monocyte|Mast_cells|NM|Neutrophil|Pericyte|SMC|Schwann_quiescent|T_NK|vEpicardial_derived,14041,0.989429920372,1303504,0.999698595825
+GSM9460459,False,D28_vs_Sham,dynamic_contrast,B_plasma|CM|DC|EC|Fibroblast|ILC2|MAIT|Macrophage_monocyte|Mast_cells|NM|Neutrophil|Pericyte|SMC|Schwann_quiescent|T_NK|vEpicardial_derived,33886,0.831476664867,10936197,0.999166493076
+GSM8595805,False,D28_vs_Sham,all_descriptive,all including Unknown,35946,1,4604287,1
+GSM9460461,False,D28_vs_Sham,all_descriptive,all including Unknown,38903,1,11103704,1
+GSM9460463,False,D28_vs_Sham,all_descriptive,all including Unknown,61437,1,16872232,1
+GSM8595803,False,D28_vs_Sham,all_descriptive,all including Unknown,14191,1,1303897,1
+GSM9460459,False,D28_vs_Sham,all_descriptive,all including Unknown,40754,1,10945320,1

@@ -1,0 +1,2 @@
+panel,dataset,source_file,rows,record,source_sha256,upstream_sha256
+FigS7A,GSE319771,source_data/additional_detail/FigS7A_complete_preselected_spot_predictions.csv.gz,251100,"one observed spot × prespecified gene × section × offset; Y, five predictions, CDF diagnostics",d185d111177f7247b06a32a6434c7dc91d399b20351bb50102171bf962ed8174,d185d111177f7247b06a32a6434c7dc91d399b20351bb50102171bf962ed8174

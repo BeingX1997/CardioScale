@@ -1,0 +1,9 @@
+estimator,reference,MAE,RMSE,signed_bias,spearman,reference_definition,reference_denominator,sections,common_spot_grid_records
+mean_cell_as_cell,A_centroid_cell,0.186584406929194,0.238457418630586,0.124733324658236,0.636041416275406,number of CM centroids,all eligible cell centroids in spot,8,23049
+mean_cell_as_cell,B_cell_equivalent,0.183753086492877,0.233061754938465,0.124134059179996,0.655793451796839,sum CM overlap fractions f,sum all eligible cell overlap fractions f,8,23049
+mean_cell_as_cell,C_overlap_area,0.178301123515414,0.231834911343677,0.0153861145733815,0.556786264888264,sum CM f times cell area,sum all eligible f times cell area in square micrometres,8,23049
+mean_cell_as_cell,D_panel_transcript,0.16583395390752,0.216581673207753,0.0363590211046234,0.614900149067794,observed panel transcripts assigned to CM in spot,all observed panel transcripts assigned to eligible cells in spot,8,23049
+unit_as_transcript,A_centroid_cell,0.238028523106338,0.28946481704506,0.19738575817805,0.636041416275406,number of CM centroids,all eligible cell centroids in spot,8,23049
+unit_as_transcript,B_cell_equivalent,0.23652543996993,0.284841479570125,0.196786492699809,0.655793451796839,sum CM overlap fractions f,sum all eligible cell overlap fractions f,8,23049
+unit_as_transcript,C_overlap_area,0.195534735682735,0.250137573686181,0.0880385480931951,0.556786264888264,sum CM f times cell area,sum all eligible f times cell area in square micrometres,8,23049
+unit_as_transcript,D_panel_transcript,0.190728307907212,0.24305425388228,0.109011454624437,0.614900149067794,observed panel transcripts assigned to CM in spot,all observed panel transcripts assigned to eligible cells in spot,8,23049

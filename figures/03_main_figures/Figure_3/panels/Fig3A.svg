@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="241.182992pt" height="196.747087pt" viewBox="0 0 241.182992 196.747087" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>CardioScale journal renderer v02</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 196.747087 
+L 241.182992 196.747087 
+L 241.182992 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 8.467479 108.30502 
+L 16.03541 79.715058 
+L 37.618028 68.223014 
+L 65.927697 72.42742 
+L 97.320597 90.085927 
+L 91.714722 108.585314 
+L 58.079472 115.312364 
+L 28.648628 113.910895 
+z
+" clip-path="url(#p481724aa20)" style="fill: #d4e9e6; stroke: #08796d; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 23.042753 108.585314 
+C 27.577174 108.585314 31.926488 106.783769 35.132808 103.577449 
+C 38.339127 100.37113 40.140672 96.021816 40.140672 91.487395 
+C 40.140672 86.952974 38.339127 82.603661 35.132808 79.397341 
+C 31.926488 76.191021 27.577174 74.389477 23.042753 74.389477 
+C 18.508332 74.389477 14.159019 76.191021 10.952699 79.397341 
+C 7.746379 82.603661 5.944835 86.952974 5.944835 91.487395 
+C 5.944835 96.021816 7.746379 100.37113 10.952699 103.577449 
+C 14.159019 106.783769 18.508332 108.585314 23.042753 108.585314 
+L 23.042753 108.585314 
+z
+" clip-path="url(#p481724aa20)" style="fill: none; stroke: #245680; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 90.032959 108.585314 
+C 94.56738 108.585314 98.916693 106.783769 102.123013 103.577449 
+C 105.329333 100.37113 107.130878 96.021816 107.130878 91.487395 
+C 107.130878 86.952974 105.329333 82.603661 102.123013 79.397341 
+C 98.916693 76.191021 94.56738 74.389477 90.032959 74.389477 
+C 85.498538 74.389477 81.149225 76.191021 77.942905 79.397341 
+C 74.736585 82.603661 72.935041 86.952974 72.935041 91.487395 
+C 72.935041 96.021816 74.736585 100.37113 77.942905 103.577449 
+C 81.149225 106.783769 85.498538 108.585314 90.032959 108.585314 
+L 90.032959 108.585314 
+z
+" clip-path="url(#p481724aa20)" style="fill: none; stroke: #245680; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+  </g>
+  <g id="text_1">
+   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #162e3b" x="1.929464" y="11.898869" transform="rotate(-0 1.929464 11.898869)">A</text>
+  </g>
+  <g id="text_2">
+   <text style="font-weight: 700; font-size: 9.15px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #162e3b" x="21.706469" y="12.854983" transform="rotate(-0 21.706469 12.854983)">Conditional uniform allocation</text>
+  </g>
+  <g id="text_3">
+   <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #46606a" x="6.029575" y="36.509178" transform="rotate(-0 6.029575 36.509178)">Schematic</text>
+  </g>
+  <g id="text_4">
+   <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #162e3b" x="112.391274" y="61.975332" transform="rotate(-0 112.391274 61.975332)">Fixed cell–gene count  n</text>
+  </g>
+  <g id="text_5">
+   <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #162e3b" x="112.391274" y="91.487395" transform="rotate(-0 112.391274 91.487395)">Spot overlap probability  w</text>
+  </g>
+  <g id="text_6">
+   <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #162e3b" x="112.391274" y="120.999458" transform="rotate(-0 112.391274 120.999458)">Unsampled  1 − Σₛ wₛ</text>
+  </g>
+  <g id="text_7">
+   <text style="font-weight: 700; font-size: 8.7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #162e3b" x="7.23549" y="157.397669" transform="rotate(-0 7.23549 157.397669)">Mean   Σ n w</text>
+  </g>
+  <g id="text_8">
+   <text style="font-weight: 700; font-size: 8.7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #162e3b" x="113.356006" y="157.397669" transform="rotate(-0 113.356006 157.397669)">Variance   Σ n w(1 − w)</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p481724aa20">
+   <rect x="4.82366" y="62.056552" width="103.708687" height="58.861687"/>
+  </clipPath>
+ </defs>
+</svg>

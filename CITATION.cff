@@ -1,0 +1,25 @@
+cff-version: "1.2.0"
+message: "If you use CardioScale in your research, please cite this software."
+title: "CardioScale: Loss- and depth-dependent evaluation of cell-to-spot projection"
+type: software
+version: "1.0.0"
+
+authors:
+  - family-names: Huang
+    given-names: Bingxin
+    affiliation: Peking University Third Hospital
+    orcid: "https://orcid.org/0000-0003-1371-4742"
+
+repository-code: "https://github.com/BeingX1997/CardioScale"
+
+abstract: "A reproducible computational framework for evaluating cell-to-spot projection accuracy in cardiac spatial transcriptomics, with analyses of spatial geometry, loss functions, detection depth, conditional allocation models, and cellular composition estimands."
+
+keywords:
+  - spatial transcriptomics
+  - cardiac Xenium
+  - cell-to-spot projection
+  - reconstruction error
+  - detection depth
+  - reproducibility
+
+license: MIT

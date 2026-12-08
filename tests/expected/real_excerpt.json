@@ -1,0 +1,10 @@
+{
+  "ref_count": 22.0,
+  "observed_area_SSE": 3.87853479218313,
+  "observed_centroid_SSE": 5.0,
+  "expected_area_SSE": 3.96458544780314,
+  "D_obs": 1.12146520781687,
+  "D_null": 2.10454498725963,
+  "cross_term": -0.983079779442756,
+  "eta": -0.467122245138055
+}

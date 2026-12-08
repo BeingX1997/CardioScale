@@ -1,0 +1,12 @@
+# Data provenance and attribution
+
+| Source | Section-level records | Associated publication |
+| --- | --- | --- |
+| Mouse, [GSE280376](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE280376) | GSM8595803, GSM8595804, GSM8595805, GSM9460459, GSM9460460, GSM9460461, GSM9460462, GSM9460463 | [Chan et al., Nature Cardiovascular Research](https://doi.org/10.1038/s44161-025-00739-6) |
+| Human, [GSE319771](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE319771) | GSM9526112, GSM9526123, GSM9526127 | [Neyazi et al., Circulation](https://doi.org/10.1161/CIRCULATIONAHA.126.079304) |
+
+The [section manifest](../data_manifest/studies.csv) links each sample to its own GEO record. The [download manifest](../data_manifest/geo_files.csv) retains the depositor's filenames so that downloaded files can be matched unambiguously. Its download checksums refer to the archived deposited bytes. Where present, a separate parsed checksum verifies the expanded input used by the numerical workflow.
+
+The repository distributes CardioScale figure sources, analytical tables, limited public metadata and a compact derived mouse example. The detailed coordinate and annotation extracts for Figures 1B, 1C and S1D and Table S14 are assembled on the user’s computer from official GEO inputs. The four assembled files are omitted from the archive. See the [preparation instructions](../README.md). It excludes original GEO data archives, article files and third-party article figures. Some figure sources are public-section coordinates, gene symbols and spot-level analytical outputs. Local cell and spot indexes in the example are computational indexes. They are not clinical identifiers. See [additional source data](../data_manifest/additional_source_data.csv) for the detailed human preselected-gene output.
+
+Use the series and paper citations above when reusing the respective sources. The [GEO disclaimer](https://www.ncbi.nlm.nih.gov/geo/info/disclaimer.html) explains the possible rights of depositors. The mouse and human articles display different publication licenses. Those article licenses alone do not establish permission to relicense data deposited at GEO. [Licensing by material](../LICENSING.md) sets the scope of the grants for original CardioScale work. [Third-party notices](../THIRD_PARTY_NOTICES.md) identify the deposited measurements, metadata and font components that retain their original terms.

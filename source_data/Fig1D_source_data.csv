@@ -1,0 +1,4 @@
+symbol,label,definition
+Y,Molecule coordinates,Count observed positions inside each circle.
+C,Cell centroids,Assign the entire cell library to its centroid.
+A,Overlap fractions,Split counts by intersected polygon area.

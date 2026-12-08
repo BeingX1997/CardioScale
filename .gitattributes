@@ -1,0 +1,5 @@
+# Preserve release bytes on checkout, including canonical CSV line endings.
+* -text
+*.png binary
+*.pdf binary
+*.gz binary

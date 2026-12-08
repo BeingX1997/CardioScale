@@ -1,0 +1,24 @@
+/public_data/
+/outputs/
+/test_output/
+/private_qc/
+/release_pack/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.env
+.env.*
+*.pem
+*.p12
+*.key
+*.partial
+.DS_Store
+Thumbs.db
+
+# Local assemblies containing deposited coordinates or the complete annotation dictionary.
+/source_data/Fig1B_source_data.csv.gz
+/source_data/Fig1C_source_data.csv.gz
+/source_data/FigS1D_source_data.csv
+/supplementary_tables/Table_S14.csv

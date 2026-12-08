@@ -1,0 +1,20 @@
+symbol,manuscript_math,meaning,unit_and_denominator,historic_label_or_context
+i,i,cell index,one segmented cell,cell_id
+s,s,virtual spot index,one eligible centre and offset,spot_id
+g,g,gene index,targeted panel feature,gene
+c,c,cell-type index,CM or non-CM for composition,cell_type
+N_ig,N_{ig},"detected, cell-assigned gene count","integer counts, a cell and a gene",n in Figure 3A
+w_is,w_{is},fraction of a polygon intersecting the spot,intersection area / whole cell area,w in Figure 3A
+Y_sg,Y_{sg},observed coordinate projection,detected counts per eligible spot and panel gene,coordinate count
+A_sg,A_{sg},conditional mean or area projection,sum of detected counts times overlap fractions,area_mean
+C_sg,C_{sg},centroid assignment,counts from cells with centroid in that disk,centroid
+M_sg,M_{sg},smallest integer conditional median,"spot and gene predictor, counts",exact_median
+V_sg,V_{sg},conditional variance,"sum of N_ig w_is (1−w_is), squared counts",conditional allocation
+E,E=Y-A,observed residual,counts per spot–gene entry,residual
+Q,Q=A-C,predictor contrast,counts per spot–gene entry,contrast
+D_obs,D_{\mathrm{obs}},observed centroid SSE minus area SSE,squared counts on whole common matrix,D_obs
+D_null,D_{\mathrm{null}},predicted squared-error difference,squared Frobenius norm of Q,D_null
+η,\eta,"2〈E,Q〉 / D_null",dimensionless; undefined when denominator meets cutoff,eta
+p_c,p_c,cell-number fraction,cells of type c / all eligible cells,p or p_c
+M_c,M_c,mean detected panel library per cell of type c,panel counts per cell,type-specific detected library
+τ_c,\tau_c,panel-transcript contribution fraction,p_c M_c / sum_j p_j M_j,w or w_c in historical tissue composition outputs

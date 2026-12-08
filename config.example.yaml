@@ -1,0 +1,7 @@
+schema_version: 1
+public_inputs: public_data
+workspace: outputs/numerical
+figure_sources: source_data
+figure_output: outputs/figures
+seed: 20261205
+formal_offsets: [0, 3, 12, 15]

@@ -1,0 +1,3 @@
+# Example data
+
+study/ holds a minimal set of official mouse GSM metadata fields and fixed numerical settings. real_excerpt/ contains one real, previously analysed gene-grid combination. Local cell and spot indexes are reindexed integers. Count is detected Aqp4 per matched cell, eligible_centroid_spot is −1 outside eligible circles, and weight is the fraction of a cell area in an eligible spot. The observed column holds the historical direct coordinate count per eligible spot. Separately, the tests generate explicitly synthetic public-format rows in a disposable workspace. They never enter the figure sources.

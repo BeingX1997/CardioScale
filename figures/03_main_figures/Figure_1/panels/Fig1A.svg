@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="241.182992pt" height="196.747087pt" viewBox="0 0 241.182992 196.747087" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>CardioScale journal renderer v02</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 196.747087 
+L 241.182992 196.747087 
+L 241.182992 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="patch_2">
+   <path d="M 63.875543 97.539073 
+Q 86.586791 113.131014 108.376314 128.090164 
+" style="fill: none; stroke: #245680; stroke-linecap: round"/>
+   <path d="M 106.643762 124.959946 
+L 108.376314 128.090164 
+L 104.832608 127.598075 
+z
+" style="fill: #245680; stroke: #245680; stroke-linecap: round"/>
+  </g>
+  <g id="patch_3">
+   <path d="M 176.352079 97.555405 
+Q 154.115883 113.129609 132.795444 128.062418 
+" style="fill: none; stroke: #a34b32; stroke-linecap: round"/>
+   <path d="M 136.334386 127.537162 
+L 132.795444 128.062418 
+L 134.498605 124.916111 
+z
+" style="fill: #a34b32; stroke: #a34b32; stroke-linecap: round"/>
+  </g>
+  <g id="text_1">
+   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #162e3b" x="1.929464" y="11.898869" transform="rotate(-0 1.929464 11.898869)">A</text>
+  </g>
+  <g id="text_2">
+   <text style="font-weight: 700; font-size: 9.15px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #162e3b" x="21.706469" y="12.854983" transform="rotate(-0 21.706469 12.854983)">Cohorts and grid design</text>
+  </g>
+  <g id="text_3">
+   <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #46606a" x="6.029575" y="36.509178" transform="rotate(-0 6.029575 36.509178)">Schematic</text>
+  </g>
+  <g id="text_4">
+   <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #245680" x="62.225212" y="62.959068" transform="rotate(-0 62.225212 62.959068)">8 mouse GSMs</text>
+  </g>
+  <g id="text_5">
+   <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e3b" x="62.225212" y="85.584983" transform="rotate(-0 62.225212 85.584983)">475 panel genes</text>
+  </g>
+  <g id="text_6">
+   <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #a34b32" x="177.993048" y="62.959068" transform="rotate(-0 177.993048 62.959068)">3 human sections</text>
+  </g>
+  <g id="text_7">
+   <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e3b" x="177.993048" y="85.584983" transform="rotate(-0 177.993048 85.584983)">477 panel genes</text>
+  </g>
+  <g id="text_8">
+   <text style="font-weight: 700; font-size: 8.3px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e3b" x="120.591496" y="143.814281" transform="rotate(-0 120.591496 143.814281)">Xenium cell-to-spot projection</text>
+  </g>
+  <g id="text_9">
+   <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162e3b" x="120.591496" y="166.644782" transform="rotate(-0 120.591496 166.644782)">Four shared grid offsets</text>
+  </g>
+ </g>
+</svg>

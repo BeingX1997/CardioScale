@@ -1,0 +1,5 @@
+reference,numerator,denominator,support
+A,number of CM centroids,all eligible cell centroids in spot,"QV20 annotated positive-library positive-repaired-geometry cells; unique spot grid, tissue overlap >=50%; denominator=0 -> NA"
+B,sum CM overlap fractions f,sum all eligible cell overlap fractions f,"QV20 annotated positive-library positive-repaired-geometry cells; unique spot grid, tissue overlap >=50%; denominator=0 -> NA"
+C,sum CM f times cell area,sum all eligible f times cell area in square micrometres,"QV20 annotated positive-library positive-repaired-geometry cells; unique spot grid, tissue overlap >=50%; denominator=0 -> NA"
+D,observed panel transcripts assigned to CM in spot,all observed panel transcripts assigned to eligible cells in spot,"QV20 annotated positive-library positive-repaired-geometry cells; unique spot grid, tissue overlap >=50%; denominator=0 -> NA"

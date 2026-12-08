@@ -1,0 +1,6 @@
+component,symbol,definition
+cell_count,n_cg,Fixed panel count in cell c.
+spot_probability,w_cs,Cell area intercepted by spot s / whole cell area.
+unsampled,1 - sum_s w_cs,"Remaining cell area, including inter-spot gaps."
+mean,sum_c n_cg w_cs,Conditional mean for a spot and gene.
+variance,sum_c n_cg w_cs (1-w_cs),Independent molecule allocations within a cell.

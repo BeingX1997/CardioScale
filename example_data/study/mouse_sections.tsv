@@ -1,0 +1,9 @@
+sample	title	condition	statistical_unit
+GSM8595803	Sham day 7 Xenium	Sham	GSM exploratory
+GSM8595804	Cryoablation day 7 Xenium	D7	GSM exploratory
+GSM8595805	Cryoablation day 28 Xenium	D28	GSM exploratory
+GSM9460459	Sham day 7 Xenium slide 2	Sham	GSM exploratory
+GSM9460460	Cryoablation day 7 Xenium slide 2	D7	GSM exploratory
+GSM9460461	Cryoablation day 28 Xenium slide 2	D28	GSM exploratory
+GSM9460462	Cryoablation day 7 Xenium slide 3	D7	GSM exploratory
+GSM9460463	Cryoablation day 28 Xenium slide 3	D28	GSM exploratory

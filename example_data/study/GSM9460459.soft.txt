@@ -1,0 +1,4 @@
+!Sample_title = Sham day 7 Xenium slide 2
+!Sample_submission_date = Jan 16 2026
+!Sample_source_name_ch1 = heart left ventricles
+!Sample_platform_id = GPL33896

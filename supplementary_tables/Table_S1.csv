@@ -1,0 +1,12 @@
+section,sample,series,species,condition,region,platform,formal_offsets,identity_unit,projection_support
+M1,GSM8595803,GSE280376,mouse,Sham,Left ventricle,Xenium,"0,3,12,15",GSM / tissue section,assigned / annotated / usable positive-area cells
+M2,GSM8595804,GSE280376,mouse,D7,Left ventricle,Xenium,"0,3,12,15",GSM / tissue section,assigned / annotated / usable positive-area cells
+M3,GSM8595805,GSE280376,mouse,D28,Left ventricle,Xenium,"0,3,12,15",GSM / tissue section,assigned / annotated / usable positive-area cells
+M4,GSM9460459,GSE280376,mouse,Sham,Left ventricle,Xenium,"0,3,12,15",GSM / tissue section,assigned / annotated / usable positive-area cells
+M5,GSM9460460,GSE280376,mouse,D7,Left ventricle,Xenium,"0,3,12,15",GSM / tissue section,assigned / annotated / usable positive-area cells
+M6,GSM9460461,GSE280376,mouse,D28,Left ventricle,Xenium,"0,3,12,15",GSM / tissue section,assigned / annotated / usable positive-area cells
+M7,GSM9460462,GSE280376,mouse,D7,Left ventricle,Xenium,"0,3,12,15",GSM / tissue section,assigned / annotated / usable positive-area cells
+M8,GSM9460463,GSE280376,mouse,D28,Left ventricle,Xenium,"0,3,12,15",GSM / tissue section,assigned / annotated / usable positive-area cells
+H1,GSM9526112,GSE319771,human,control,Right ventricle,Xenium,"0,3,12,15",GSM / tissue section,assigned / usable positive-area cells
+H2,GSM9526123,GSE319771,human,control,Left ventricle,Xenium,"0,3,12,15",GSM / tissue section,assigned / usable positive-area cells
+H3,GSM9526127,GSE319771,human,sarcoid,Septum,Xenium,"0,3,12,15",GSM / tissue section,assigned / usable positive-area cells

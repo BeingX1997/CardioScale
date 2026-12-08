@@ -1,0 +1,7 @@
+"""Numerical integration check on one real archived mouse gene-grid excerpt."""
+from pathlib import Path
+import json,numpy as np,pandas as pd
+from scipy import sparse
+def run():
+ e=Path(__file__).resolve().parents[1];d=e/'example_data/real_excerpt';c=pd.read_csv(d/'cells.csv');t=pd.read_csv(d/'spots.csv');z=pd.read_csv(d/'weights.csv',float_precision='round_trip');w=sparse.coo_matrix((z.weight,(z.spot,z.cell)),shape=(len(t),len(c))).tocsr();n=c['count'].to_numpy();y=t.observed.to_numpy();a=w@n;valid=c.eligible_centroid_spot>=0;cent=np.bincount(c.loc[valid,'eligible_centroid_spot'],weights=c.loc[valid,'count'],minlength=len(t));v=(w-w.multiply(w))@n;D=float(np.sum((y-cent)**2)-np.sum((y-a)**2));dn=np.sum((a-cent)**2);cross=2*np.dot(y-a,a-cent);obs=dict(ref_count=y.sum(),observed_area_SSE=np.sum((y-a)**2),observed_centroid_SSE=np.sum((y-cent)**2),expected_area_SSE=v.sum(),D_obs=D,D_null=dn,cross_term=cross,eta=cross/dn);expected=json.loads((e/'tests/expected/real_excerpt.json').read_text());diff=max(abs(obs[k]-v) for k,v in expected.items());assert all(np.isclose(obs[k],v,rtol=1e-11,atol=1e-10) for k,v in expected.items());return dict(test='12_real_mouse_gene_grid_excerpt',status='PASS',evidence=f'GSM8595803, offset 0, Aqp4; {len(t)} eligible spots, {len(c)} count-positive matched cells, {y.sum()} observed spot molecules. Eight cached numeric outputs matched, max absolute error {diff:.3g}.',seconds=0.)
+if __name__=='__main__':print(json.dumps(run()))

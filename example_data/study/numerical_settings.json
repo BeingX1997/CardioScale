@@ -1,0 +1,63 @@
+{
+  "seed": 20261205,
+  "pixel_um": 2,
+  "closing_radii_um": [
+    10,
+    20,
+    40
+  ],
+  "primary_radius_um": 20,
+  "alpha_circumradius_um": 100,
+  "hole_fill": false,
+  "continuous_scales_um": [
+    10,
+    25,
+    55,
+    100
+  ],
+  "visium_radius_um": 27.5,
+  "visium_spacing_um": 100,
+  "overlap_thresholds": [
+    0.25,
+    0.5,
+    0.75
+  ],
+  "qv_min": 20,
+  "normalize_scale": 10000,
+  "transcript_samples": [
+    "GSM8595803",
+    "GSM8595804",
+    "GSM8595805"
+  ],
+  "polygon_offsets": [
+    0,
+    3,
+    12,
+    15
+  ],
+  "case_genes": [
+    "Cadm1",
+    "Klf2",
+    "Klf4",
+    "Tnc"
+  ],
+  "relative_effect_thresholds": [
+    0,
+    0.05,
+    0.1,
+    0.2
+  ],
+  "min_gene_count": 20,
+  "tolerance": 1e-08,
+  "rotation_degrees": 0,
+  "mouse_sections": [
+    "GSM8595803",
+    "GSM8595804",
+    "GSM8595805",
+    "GSM9460459",
+    "GSM9460460",
+    "GSM9460461",
+    "GSM9460462",
+    "GSM9460463"
+  ]
+}
